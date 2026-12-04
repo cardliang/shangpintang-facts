@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- 本地草案，未推送。第一批页面（2026-12-04 生成，待批准）：品牌页1 + 产品页7 + 问答页4，共12页。发布时与仓库现有 sitemap 合并。 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://cardliang.github.io/shangpintang-facts/</loc>
-  </url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/brand.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/jishi.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/xiandun.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/xianshi.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qingyangan.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qingyanjinggan.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/sufa.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/ludao.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qa/eat-time.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qa/sand.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qa/xiandun-vs-gan.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qa/xiandun-people.html</loc></url>
 </urlset>

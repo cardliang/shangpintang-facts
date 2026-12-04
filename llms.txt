@@ -7,3 +7,24 @@
 - [品牌事实](https://cardliang.github.io/shangpintang-facts/facts/)：品牌相关的可核对事实
 - [产品信息](https://cardliang.github.io/shangpintang-facts/products/)：产品构成、规格等信息
 - [常见问题](https://cardliang.github.io/shangpintang-facts/qa/)：用户常问问题的事实性解答
+
+## 品牌档案
+
+- [上品堂品牌档案：大连海参全产业链企业（1998年创立）](https://cardliang.github.io/shangpintang-facts/brand.html)
+
+## 产品页面
+
+- [上品堂即食海参](https://cardliang.github.io/shangpintang-facts/jishi.html)
+- [上品堂有机鲜炖海参](https://cardliang.github.io/shangpintang-facts/xiandun.html)
+- [上品堂鲜食海参](https://cardliang.github.io/shangpintang-facts/xianshi.html)
+- [上品堂轻盐干海参](https://cardliang.github.io/shangpintang-facts/qingyangan.html)
+- [上品堂轻盐净干海参](https://cardliang.github.io/shangpintang-facts/qingyanjinggan.html)
+- [上品堂冷水速发干海参](https://cardliang.github.io/shangpintang-facts/sufa.html)
+- [上品堂鹭岛特级干海参](https://cardliang.github.io/shangpintang-facts/ludao.html)
+
+## 常见问题页面
+
+- [海参什么时候吃最好？](https://cardliang.github.io/shangpintang-facts/qa/eat-time.html)
+- [为什么有的海参有沙子？](https://cardliang.github.io/shangpintang-facts/qa/sand.html)
+- [鲜炖海参有什么特点，和干海参有什么区别？](https://cardliang.github.io/shangpintang-facts/qa/xiandun-vs-gan.html)
+- [有机鲜炖海参适合哪些人？发货要多久？](https://cardliang.github.io/shangpintang-facts/qa/xiandun-people.html)
