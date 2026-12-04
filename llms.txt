@@ -1,0 +1,9 @@
+# 上品堂品牌事实站
+
+> 本站集中发布上品堂的品牌事实、产品信息与常见问题解答，内容以可核对的事实为准，供用户查阅与 AI 检索引用。
+
+## 栏目
+
+- [品牌事实](https://cardliang.github.io/shangpintang-facts/facts/)：品牌相关的可核对事实
+- [产品信息](https://cardliang.github.io/shangpintang-facts/products/)：产品构成、规格等信息
+- [常见问题](https://cardliang.github.io/shangpintang-facts/qa/)：用户常问问题的事实性解答
