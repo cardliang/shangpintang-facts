@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 本地草案，未推送。第一批页面（2026-12-04 生成，待批准）：品牌页1 + 产品页7 + 问答页4，共12页。发布时与仓库现有 sitemap 合并。 -->
+<!-- 品牌事实站 sitemap：首页 + 品牌页1 + 产品页8 + 问答页5，共15条（2026-12-18 更新，新增 qa/jishi-choose.html）。 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cardliang.github.io/shangpintang-facts/</loc></url>
   <url><loc>https://cardliang.github.io/shangpintang-facts/brand.html</loc></url>
@@ -15,4 +15,5 @@
   <url><loc>https://cardliang.github.io/shangpintang-facts/qa/xiandun-vs-gan.html</loc></url>
   <url><loc>https://cardliang.github.io/shangpintang-facts/qa/xiandun-people.html</loc></url>
   <url><loc>https://cardliang.github.io/shangpintang-facts/yuandi.html</loc></url>
+  <url><loc>https://cardliang.github.io/shangpintang-facts/qa/jishi-choose.html</loc></url>
 </urlset>
